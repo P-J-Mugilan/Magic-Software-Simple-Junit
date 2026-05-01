@@ -1,0 +1,3 @@
+com\magicsoftware\exception\InvalidUserException.class
+com\magicsoftware\model\User.class
+com\magicsoftware\service\UserService.class
